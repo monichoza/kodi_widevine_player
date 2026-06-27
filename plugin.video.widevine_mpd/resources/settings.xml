@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<settings>
+    <category label="MPD Stream">
+        <setting id="mpd_url" type="text" label="MPD URL" default="" visible="true"/>
+    </category>
+    <category label="Widevine DRM">
+        <setting id="license_type" type="text" label="License Type" default="com.widevine.alpha" visible="true"/>
+        <setting id="license_url" type="text" label="License Server URL" default="https://cwip-shaka-proxy.appspot.com/no_auth" visible="true"/>
+        <setting id="widevine_keys" type="text" label="Widevine Keys (base64 PSSH)" default="" visible="false" />
+    </category>
+    <category label="Advanced">
+        <setting id="use_programmatic_keys" type="bool" label="Use Programmatic Keys" default="false" visible="true"/>
+        <setting id="key_id_1" type="text" label="Key ID 1 (32 hex)" default="" visible="true"/>
+        <setting id="key_1" type="text" label="Key 1 (32 hex)" default="" visible="true"/>
+        <setting id="key_id_2" type="text" label="Key ID 2 (32 hex)" default="" visible="true"/>
+        <setting id="key_2" type="text" label="Key 2 (32 hex)" default="" visible="true"/>
+    </category>
+</settings>

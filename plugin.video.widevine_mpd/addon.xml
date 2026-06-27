@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.widevine_mpd" version="1.0.0" name="Widevine MPD Player" provider-name="kodi">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="inputstream.adaptive" version="21.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" provides="video">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Play Widevine encrypted MPD streams</summary>
+        <description lang="en">A Kodi plugin that plays MPEG-DASH streams with Widevine DRM using inputstream.adaptive. Supports programmatic Widevine key configuration.</description>
+        <platform>all</platform>
+    </extension>
+</addon>
